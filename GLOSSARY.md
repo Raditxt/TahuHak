@@ -39,7 +39,7 @@ _Avoid_: penjelasan, tafsiran, ringkasan
 Keadaan sebuah Peraturan secara keseluruhan: berlaku, dicabut, atau belum berlaku.
 
 **Status Pasal**:
-Keadaan sebuah Pasal: berlaku, diubah, dihapus, atau dibatalkan MK. Bisa berbeda dari Status Peraturan-nya (mis. Peraturan berlaku tetapi satu Pasal-nya dibatalkan MK). "Dibatalkan MK" hanya dipakai bila **seluruh** Pasal dibatalkan; pembatalan satu Ayat atau frasa menjadi Catatan Putusan MK.
+Keadaan sebuah Pasal: berlaku, diubah, dihapus, atau dibatalkan MK. Bisa berbeda dari Status Peraturan-nya (mis. Peraturan berlaku tetapi satu Pasal-nya dibatalkan MK). "Dibatalkan MK" hanya dipakai bila **seluruh** Pasal dibatalkan; pembatalan satu Ayat atau frasa menjadi Catatan Putusan MK. Pasal Sisipan berstatus berlaku dengan Dasar Status teks Peraturan Pengubah penyisipnya.
 
 **Diubah**:
 Istilah hukum untuk isi Peraturan yang direvisi oleh Peraturan Pengubah. Berbeda dari **dicabut** (seluruh Peraturan tidak berlaku lagi), **dihapus** (Pasal atau Ayat ditiadakan oleh Peraturan Pengubah), dan **dibatalkan** (dinyatakan tidak mengikat oleh putusan pengadilan).

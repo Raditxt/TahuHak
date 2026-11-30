@@ -1,7 +1,7 @@
-// Skema Seam A (issue #4, #6, #7): Peraturan, Berkas Sumber, Pasal, Versi Pasal, Ayat, Penjelasan, Catatan Tinjauan,
-// Relasi Peraturan, Catatan Perubahan, Ayat Perubahan.
+// Skema Seam A (issue #4, #6, #7, #10): Peraturan, Berkas Sumber, Pasal, Versi Pasal, Ayat, Penjelasan, Catatan Tinjauan,
+// Relasi Peraturan, Catatan Perubahan, Ayat Perubahan, Status Pasal.
 // Istilah mengikuti GLOSSARY.md. Teks Pasal disimpan per Versi Pasal (ADR-0001), bukan di Pasal.
-import { boolean, integer, pgEnum, pgTable, real, serial, text, timestamp, unique } from "drizzle-orm/pg-core";
+import { boolean, date, integer, pgEnum, pgTable, real, serial, text, timestamp, unique } from "drizzle-orm/pg-core";
 
 export const asalTeks = pgEnum("asal_teks", ["digital", "ocr"]);
 /** digital: teks asli PDF. ocr-layak: lapisan OCR bawaan dipakai apa adanya. perlu-ocr: masuk antrean OCR laptop (ADR-0003). */
@@ -18,6 +18,9 @@ export const peraturan = pgTable(
     tahun: integer("tahun").notNull(),
     judul: text("judul").notNull(),
     asalTeks: asalTeks("asal_teks").notNull(),
+    /** Null: belum diverifikasi ke PDF resmi ("TODO" di apps/ingest/sumber/*.json). */
+    tanggalDiundangkan: date("tanggal_diundangkan"),
+    tanggalBerlaku: date("tanggal_berlaku"),
   },
   (t) => [unique().on(t.jenis, t.nomor, t.tahun)],
 );
@@ -126,7 +129,7 @@ export const cakupanPerubahan = pgEnum("cakupan_perubahan", ["pasal-utuh", "ayat
 
 /**
  * Keterangan pada sebuah Pasal: Ayat mana yang diubah dan oleh Peraturan Pengubah mana (satu angka perubahan).
- * "Sejak kapan" menunggu tanggal berlaku Peraturan (#10) dan diambil dari Peraturan Pengubah, tidak disimpan di sini.
+ * "Sejak kapan" diambil dari tanggal berlaku Peraturan Pengubah (`peraturan.tanggal_berlaku`), tidak disimpan di sini.
  */
 export const catatanPerubahan = pgTable(
   "catatan_perubahan",
@@ -153,4 +156,21 @@ export const ayatPerubahan = pgTable("ayat_perubahan", {
   urutan: integer("urutan").notNull(),
   nomor: text("nomor"),
   teks: text("teks").notNull(),
+});
+
+export const statusPasalEnum = pgEnum("status_pasal_enum", ["berlaku", "diubah", "dihapus", "dibatalkan-mk"]);
+/** Urut dari bukti terkuat. teks-peraturan mencakup teks Putusan MK. */
+export const jenisDasar = pgEnum("jenis_dasar", ["teks-peraturan", "relasi-sumber", "label-sumber"]);
+
+/** Status Pasal dan Dasar Status-nya, dihitung ulang setiap ingest. Tanggalnya dari tanggal berlaku Peraturan dasarnya. */
+export const statusPasal = pgTable("status_pasal", {
+  id: serial("id").primaryKey(),
+  pasalId: integer("pasal_id").notNull().unique().references(() => pasal.id, { onDelete: "cascade" }),
+  status: statusPasalEnum("status").notNull(),
+  dasarJenis: jenisDasar("dasar_jenis").notNull(),
+  dasarRujukan: text("dasar_rujukan").notNull(), // "Lampiran, Pasal 81 angka 46"
+  /** Null bila dasarnya Putusan MK. */
+  dasarPeraturanId: integer("dasar_peraturan_id").references(() => peraturan.id, { onDelete: "cascade" }),
+  /** False bila hanya didasarkan pada label sumber, atau "berlaku" hanya karena tidak ada Catatan Perubahan. */
+  terverifikasi: boolean("terverifikasi").notNull(),
 });

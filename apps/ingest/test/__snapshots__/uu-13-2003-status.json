@@ -1,0 +1,2279 @@
+[
+  {
+    "bagian": "batang",
+    "nomor": "1",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 1"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "2",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 2"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "3",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 3"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "4",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 4"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "5",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 5"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "6",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 6"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "7",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 7"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "8",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 8"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "9",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 9"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "10",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 10"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "11",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 11"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "12",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 12"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "13",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 1"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "14",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 2"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "15",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 15"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "16",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 16"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "17",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 17"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "18",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 18"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "19",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 19"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "20",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 20"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "21",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 21"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "22",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 22"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "23",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 23"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "24",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 24"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "25",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 25"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "26",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 26"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "27",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 27"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "28",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 28"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "29",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 29"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "30",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 30"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "31",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 31"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "32",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 32"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "33",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 33"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "34",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 34"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "35",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 35"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "36",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 36"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "37",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 3"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "38",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 38"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "39",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 39"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "40",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 40"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "41",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 41"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "42",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 4"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "43",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 5"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "44",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 6"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "45",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 7"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "46",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 8"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "47",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 9"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "48",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 10"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "49",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 11"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "50",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 50"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "51",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 51"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "52",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 52"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "53",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 53"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "54",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 54"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "55",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 55"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "56",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 12"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "57",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 13"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "58",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 14"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "59",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 15"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "60",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 60"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "61",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 16"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "61A",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 17"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "62",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 62"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "63",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 63"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "64",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 18"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "65",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 19"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "66",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 20"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "67",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 22"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "68",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 68"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "69",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 69"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "70",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 70"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "71",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 71"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "72",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 72"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "73",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 73"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "74",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 74"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "75",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 75"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "76",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 76"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "77",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 23"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "78",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 24"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "79",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 25"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "80",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 80"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "81",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 81"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "82",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 82"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "83",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 83"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "84",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 26"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "85",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 85"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "86",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 86"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "87",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 87"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "88",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 27"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "88A",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 28"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "88B",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 28"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "88C",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 28"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "88D",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 28"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "88E",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 28"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "88F",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 28"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "89",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 29"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "90",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 30"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "90A",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 31"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "90B",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 31"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "91",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 32"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "92",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 33"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "92A",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 34"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "93",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 93"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "94",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 35"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "95",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 36"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "96",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 37"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "97",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 38"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "98",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 39"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "99",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 99"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "100",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 100"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "101",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 101"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "102",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 102"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "103",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 103"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "104",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 104"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "105",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 105"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "106",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 106"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "107",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 107"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "108",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 108"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "109",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 109"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "110",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 110"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "111",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 111"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "112",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 112"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "113",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 113"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "114",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 114"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "115",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 115"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "116",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 116"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "117",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 117"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "118",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 118"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "119",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 119"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "120",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 120"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "121",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 121"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "122",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 122"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "123",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 123"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "124",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 124"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "125",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 125"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "126",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 126"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "127",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 127"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "128",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 128"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "129",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 129"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "130",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 130"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "131",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 131"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "132",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 132"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "133",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 133"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "134",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 134"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "135",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 135"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "136",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 136"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "137",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 137"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "138",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 138"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "139",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 139"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "140",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 140"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "141",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 141"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "142",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 142"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "143",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 143"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "144",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 144"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "145",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 145"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "146",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 146"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "147",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 147"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "148",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 148"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "149",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 149"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "150",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 150"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "151",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 40"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "151A",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 41"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "152",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 42"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "153",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 43"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "154",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 44"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "154A",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 45"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "155",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 46"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "156",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 47"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "157",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 48"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "157A",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 49"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "158",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 50"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "159",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 51"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "160",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 52"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "161",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 53"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "162",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 54"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "163",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 55"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "164",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 56"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "165",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 57"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "166",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 58"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "167",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 59"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "168",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 60"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "169",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 61"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "170",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 62"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "171",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 63"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "172",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 64"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "173",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 173"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "174",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 174"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "175",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 175"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "176",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 176"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "177",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 177"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "178",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 178"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "179",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 179"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "180",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 180"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "181",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 181"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "182",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 182"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "183",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 183"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "184",
+    "status": "dihapus",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 65"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "185",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 66"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "186",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 67"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "187",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 68"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "188",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 69"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "189",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 189"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "190",
+    "status": "diubah",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 70"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "191",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 191"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "191A",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 6/2023",
+      "rujukan": "Lampiran, Pasal 81 angka 71"
+    },
+    "terverifikasi": true
+  },
+  {
+    "bagian": "batang",
+    "nomor": "192",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 192"
+    },
+    "terverifikasi": false
+  },
+  {
+    "bagian": "batang",
+    "nomor": "193",
+    "status": "berlaku",
+    "dasar": {
+      "jenis": "teks-peraturan",
+      "peraturan": "UU 13/2003",
+      "rujukan": "Pasal 193"
+    },
+    "terverifikasi": false
+  }
+]
