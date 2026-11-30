@@ -6,9 +6,14 @@ import { ekstrak } from "./ekstrak.ts";
 import { bersihkan } from "./bersih.ts";
 import { nilaiMutu, type PenilaianTeks } from "./mutu.ts";
 import { parseStruktur, type Bagian } from "./struktur.ts";
+import { perbaruiStatusPasal } from "./status.ts";
 import { JARAK_URUTAN, bersihkanPenerapan, peringatanBelumDiterapkan, terapkanPengubah } from "./terapkan.ts";
 
-export type SumberMeta = { id: string; jenis: string; nomor: string; tahun: number; judul: string; url: string; halamanDetail?: string };
+export type SumberMeta = { id: string; jenis: string; nomor: string; tahun: number; judul: string; url: string; halamanDetail?: string;
+  /** YYYY-MM-DD, atau "TODO" selama belum diverifikasi ke PDF resmi (disimpan sebagai null). */
+  tanggalDiundangkan?: string;
+  tanggalBerlaku?: string;
+};
 export type OpsiIngest = { db: Db; fetch?: typeof fetch; dirData?: string; jedaMs?: [number, number] };
 export type RingkasanIngest = { penilaian: PenilaianTeks; kataAnehPer1000: number; pasal: number; penjelasan: number; tinjauan: string[];
   /** Pasal pengubah yang dilewati karena Peraturan sasarannya belum diingest, mis. "Lampiran, Pasal 81: UU 13/2003 belum diingest". */
@@ -20,6 +25,8 @@ export type RingkasanIngest = { penilaian: PenilaianTeks; kataAnehPer1000: numbe
 const kunci = (bagian: Bagian, nomor: string) => `${bagian}:${nomor}`;
 /** Rujukan Versi Pasal ke tempatnya di Peraturan sumber: "Pasal 156" atau "Lampiran, Pasal 81". */
 const rujukan = (bagian: Bagian, nomor: string) => (bagian === "lampiran" ? `Lampiran, Pasal ${nomor}` : `Pasal ${nomor}`);
+
+const tanggal = (t?: string) => (t && t !== "TODO" ? t : null);
 
 export async function ingest(meta: SumberMeta, opsi: OpsiIngest): Promise<RingkasanIngest> {
   const berkas = await ambilPdf(meta.url, {
@@ -37,11 +44,13 @@ export async function ingest(meta: SumberMeta, opsi: OpsiIngest): Promise<Ringka
   const perubahanDilewati: string[] = [];
   const peringatan: string[] = [];
 
+  const isiPeraturan = { judul: meta.judul, asalTeks: asal, tanggalDiundangkan: tanggal(meta.tanggalDiundangkan), tanggalBerlaku: tanggal(meta.tanggalBerlaku) };
+
   await opsi.db.transaction(async (tx) => {
     const [p] = await tx
       .insert(s.peraturan)
-      .values({ jenis: meta.jenis, nomor: meta.nomor, tahun: meta.tahun, judul: meta.judul, asalTeks: asal })
-      .onConflictDoUpdate({ target: [s.peraturan.jenis, s.peraturan.nomor, s.peraturan.tahun], set: { judul: meta.judul, asalTeks: asal } })
+      .values({ jenis: meta.jenis, nomor: meta.nomor, tahun: meta.tahun, ...isiPeraturan })
+      .onConflictDoUpdate({ target: [s.peraturan.jenis, s.peraturan.nomor, s.peraturan.tahun], set: isiPeraturan })
       .returning();
     const peraturanId = p!.id;
 
@@ -64,6 +73,9 @@ export async function ingest(meta: SumberMeta, opsi: OpsiIngest): Promise<Ringka
         set: { diambilPada: berkas.diambilPada, url: berkas.url, path: berkas.path, penilaianTeks: mutu.penilaian, kataAnehPer1000: mutu.kataAnehPer1000 },
       });
     if (!struktur) return;
+    const sasaran = async () =>
+      (await tx.select().from(s.relasiPeraturan).where(eq(s.relasiPeraturan.sumberPeraturanId, peraturanId))).map((r) => r.sasaranPeraturanId);
+    const sasaranLama = await sasaran();
     await bersihkanPenerapan(tx, peraturanId);
 
     // Pasal yang tidak lagi ditemukan di hasil parse dibuang; yang ada di-upsert. Pasal yang punya Versi Pasal dari
@@ -134,6 +146,8 @@ export async function ingest(meta: SumberMeta, opsi: OpsiIngest): Promise<Ringka
       });
       perubahanDilewati.push(...r.dilewati);
     }
+    // Penentu Status: sasaran lama ikut dihitung ulang karena mungkin tidak lagi diubah Peraturan ini.
+    await perbaruiStatusPasal(tx, [...new Set([peraturanId, ...sasaranLama, ...(await sasaran())])]);
     peringatan.push(...(await peringatanBelumDiterapkan(tx, { id: peraturanId, jenis: meta.jenis, nomor: meta.nomor, tahun: meta.tahun })));
   });
 

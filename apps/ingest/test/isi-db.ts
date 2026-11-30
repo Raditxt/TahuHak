@@ -99,3 +99,26 @@ export async function bacaIsi(db: Db, jenis: string, nomor: string, tahun: numbe
 }
 
 export type IsiDb = NonNullable<Awaited<ReturnType<typeof bacaIsi>>>;
+
+/** Status setiap Pasal sebuah Peraturan beserta Dasar Status-nya, urut Pasal (#10). */
+export async function bacaStatus(db: Db, jenis: string, nomor: string, tahun: number) {
+  const s = schema;
+  const semuaPeraturan = await db.select().from(s.peraturan);
+  const p = semuaPeraturan.find((x) => x.jenis === jenis && x.nomor === nomor && x.tahun === tahun)!;
+  const baris = await db
+    .select()
+    .from(s.pasal)
+    .leftJoin(s.statusPasal, eq(s.statusPasal.pasalId, s.pasal.id))
+    .where(eq(s.pasal.peraturanId, p.id))
+    .orderBy(asc(s.pasal.urutan));
+  return baris.map(({ pasal, status_pasal: st }) => {
+    const d = semuaPeraturan.find((x) => x.id === st?.dasarPeraturanId);
+    return {
+      bagian: pasal.bagian,
+      nomor: pasal.nomor,
+      status: st?.status ?? null,
+      dasar: st && { jenis: st.dasarJenis, peraturan: d ? `${d.jenis} ${d.nomor}/${d.tahun}` : null, rujukan: st.dasarRujukan },
+      terverifikasi: st?.terverifikasi ?? null,
+    };
+  });
+}
