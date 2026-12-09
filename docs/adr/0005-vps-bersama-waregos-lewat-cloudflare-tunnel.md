@@ -1,5 +1,7 @@
 # VPS bersama Waregos, akses lewat Cloudflare Tunnel
 
+> **Digantikan (superseded) 2 Des 2026** oleh [ADR-0007](0007-vercel-hobby-neon-free-dns-cloudflare.md): TahuHak pindah ke Vercel Hobby + Neon Free dengan DNS Cloudflare, dan tidak lagi berjalan di VPS ini. Isi di bawah disimpan sebagai catatan. Yang tetap berlaku lewat ADR-0007 hanya dua hal: tanpa model lokal, dan ingestion di laptop.
+
 TahuHak berjalan di VPS yang dipakai bersama proyek lain. Penghuni utamanya **Waregos**, sistem kasir dan stok untuk toko keluarga yang menyimpan buku toko sungguhan. Aturan pertamanya: **Waregos harus tetap aman dan berjalan, apa pun yang terjadi pada TahuHak.** ADR ini menggantikan bagian VPS, Caddy, dan anggaran sumber daya di ADR-0003, serta bagian Deploy di spec #3.
 
 ## Server

@@ -23,7 +23,7 @@ Terinspirasi pasal.id, tapi bukan tiruan. Pasal.id menjawab "pasal X bunyinya ap
 | 6 | Tim | Solo, sekitar 6 jam/hari |
 | 7 | Pemilihan topik | Kategori disusun dari data aduan publik, lalu divalidasi lewat Google Form ke warga. Jumlah topik saat rilis mengikuti data |
 | 8 | Pemeriksa isi | Pengembang + AI, dengan disclaimer untuk memvalidasi ke bantuan hukum atau ahli hukum |
-| 9 | Biaya | Gratis. Donasi (Saweria/Trakteer) ada tapi tidak ditonjolkan |
+| 9 | Biaya | Gratis dan non-profit, tanpa tombol donasi |
 | 10 | Login & kuota | Tanya AI bisa tanpa login dengan kuota harian kecil, lebih banyak setelah login. Halaman topik dan baca pasal bebas |
 | 11 | Privasi | Pertanyaan/cerita pengguna **tidak disimpan sama sekali**: diproses lalu dibuang |
 | 12 | Situasi darurat | Dijawab seperti biasa + disclaimer |
