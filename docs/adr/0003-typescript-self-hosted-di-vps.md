@@ -1,6 +1,8 @@
 # TypeScript penuh, self-hosted di satu VPS
 
-> **Diperbarui 6 Nov 2026:** server, jalur akses publik, dan anggaran sumber daya digantikan [ADR-0005](0005-vps-bersama-waregos-lewat-cloudflare-tunnel.md) (VPS bersama Waregos, Cloudflare Tunnel, batas 1 GB, tanpa model lokal, ingestion di laptop). Keputusan bahasa dan OCR di bawah tetap berlaku.
+> **Bagian hosting digantikan (superseded) 2 Des 2026** oleh [ADR-0007](0007-vercel-hobby-neon-free-dns-cloudflare.md): web di Vercel Hobby, Postgres di Neon Free, DNS di Cloudflare. Yang digantikan adalah server VPS, Docker Compose di produksi, bagian Anggaran sumber daya, serta backup dan uptime di Consequences. Keputusan bahasa (TypeScript penuh), OCR di laptop, dan Considered Options soal Python tetap berlaku.
+>
+> *Sebelumnya, 6 Nov 2026:* server, jalur akses publik, dan anggaran sumber daya digantikan [ADR-0005](0005-vps-bersama-waregos-lewat-cloudflare-tunnel.md), yang kini juga sudah digantikan ADR-0007.
 
 Seluruh sistem ditulis dalam TypeScript (monorepo pnpm: web Next.js, CLI ingestion Node, skema Drizzle bersama) dan berjalan di VPS lewat Docker Compose (servernya diatur ADR-0005), dengan PostgreSQL (+ pgvector bila nanti perlu) dan Better Auth di Postgres yang sama. Rancangan awal di `docs/keputusan-produk.md` adalah Supabase + Vercel + ingestion Python. Itu diganti karena tiga hal: pengembang ingin satu bahasa, tidak ada biaya platform tambahan, dan log aplikasi tetap di tangan sendiri sesuai ADR-0002. Satu-satunya pihak luar di jalur permintaan adalah Cloudflare sebagai pemroses transit (ADR-0005). Riset sumber (4 Nov 2026) menunjukkan peraturan.go.id, JDIH BPK, JDIH Sulsel, dan JDIH Makassar bisa diambil dengan HTTP biasa, jadi headless browser tidak diperlukan.
 
