@@ -1,6 +1,6 @@
 # TypeScript penuh, self-hosted di satu VPS
 
-> **Bagian hosting digantikan (superseded) 2 Des 2026** oleh [ADR-0007](0007-vercel-hobby-neon-free-dns-cloudflare.md): web di Vercel Hobby, Postgres di Neon Free, DNS di Cloudflare. Yang digantikan adalah server VPS, Docker Compose di produksi, bagian Anggaran sumber daya, serta backup dan uptime di Consequences. Keputusan bahasa (TypeScript penuh), OCR di laptop, dan Considered Options soal Python tetap berlaku.
+> **Bagian hosting digantikan (superseded) 2 Des 2026** oleh [ADR-0007](0007-vercel-hobby-neon-free-dns-cloudflare.md): web di Vercel Hobby, Postgres di Neon Free, DNS di Cloudflare. Yang digantikan: server VPS, Docker Compose di produksi, bagian Anggaran sumber daya, backup dan uptime di Consequences, serta penolakan Vercel di Considered Options. Yang tetap berlaku: TypeScript penuh dalam monorepo pnpm, OCR di laptop (penyebutan "VPS" di bagian itu kini berarti database produksi), dan penolakan ingestion Python.
 >
 > *Sebelumnya, 6 Nov 2026:* server, jalur akses publik, dan anggaran sumber daya digantikan [ADR-0005](0005-vps-bersama-waregos-lewat-cloudflare-tunnel.md), yang kini juga sudah digantikan ADR-0007.
 
