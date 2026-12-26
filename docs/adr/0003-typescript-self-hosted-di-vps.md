@@ -1,6 +1,6 @@
 # TypeScript penuh, self-hosted di satu VPS
 
-> **Bagian hosting digantikan (superseded) 2 Des 2026** oleh [ADR-0007](0007-vercel-hobby-neon-free-dns-cloudflare.md): web di Vercel Hobby, Postgres di Neon Free, DNS di Cloudflare. Yang digantikan: server VPS, Docker Compose di produksi, bagian Anggaran sumber daya, backup dan uptime di Consequences, serta penolakan Vercel di Considered Options. Yang tetap berlaku: TypeScript penuh dalam monorepo pnpm, OCR di laptop (penyebutan "VPS" di bagian itu kini berarti database produksi), dan penolakan ingestion Python.
+> **Bagian hosting digantikan (superseded) 2 Des 2026** oleh [ADR-0007](0007-vercel-hobby-neon-free-dns-cloudflare.md): web di Vercel Hobby, Postgres di Neon Free, DNS di Cloudflare. Yang digantikan: server VPS, Docker Compose di produksi, bagian Anggaran sumber daya, backup dan uptime di Consequences, penolakan Vercel di Considered Options, serta pernyataan bahwa log aplikasi tetap di tangan sendiri dan Cloudflare satu-satunya pihak luar di jalur permintaan. Yang tetap berlaku: TypeScript penuh dalam monorepo pnpm, OCR di laptop, dan penolakan ingestion Python.
 >
 > *Sebelumnya, 6 Nov 2026:* server, jalur akses publik, dan anggaran sumber daya digantikan [ADR-0005](0005-vps-bersama-waregos-lewat-cloudflare-tunnel.md), yang kini juga sudah digantikan ADR-0007.
 
@@ -11,9 +11,9 @@ Seluruh sistem ditulis dalam TypeScript (monorepo pnpm: web Next.js, CLI ingesti
 - **Supabase + Vercel**: ditolak. Free tier Supabase (500 MB, proyek di-pause bila tidak aktif) tidak cukup untuk seluruh Perda plus peraturan nasional, dan Vercel Hobby menambah satu tempat lagi yang menyimpan log request.
 - **Ingestion dengan Python** (PyMuPDF lebih kuat untuk PDF): ditolak demi satu bahasa.
 
-## OCR tidak dijalankan di VPS
+## OCR dijalankan di laptop, bukan di produksi
 
-OCR (`ocrmypdf --force-ocr -l ind`) untuk Perda hasil scan dijalankan **sekali di laptop pengembang**, lalu teks hasilnya diunggah ke VPS. VPS tidak punya job OCR terjadwal. Kalau penjelajahan bulanan menemukan PDF scan baru, PDF itu ditandai masuk antrean OCR untuk diproses di laptop.
+OCR (`ocrmypdf --force-ocr -l ind`) untuk Perda hasil scan dijalankan **sekali di laptop pengembang**, lalu teks hasilnya diimpor ke database produksi (Neon, ADR-0007). Tidak ada job OCR terjadwal di produksi. Kalau penjelajahan bulanan menemukan PDF scan baru, PDF itu ditandai masuk antrean OCR untuk diproses di laptop.
 
 ## Anggaran sumber daya
 
