@@ -66,7 +66,8 @@ Postgres: Peraturan · Pasal · Versi Pasal · Status · Topik
 - **Next.js** untuk web dan **Node.js** untuk CLI ingestion (pdfjs)
 - **PostgreSQL** dengan **Drizzle ORM** dan full-text search
 - **Vitest** untuk tes
-- **Docker Compose** di VPS bersama, akses publik lewat **Cloudflare Tunnel** ([ADR-0005](docs/adr/0005-vps-bersama-waregos-lewat-cloudflare-tunnel.md))
+- Hosting: web di **Vercel Hobby**, Postgres di **Neon Free**, DNS di **Cloudflare** ([ADR-0007](docs/adr/0007-vercel-hobby-neon-free-dns-cloudflare.md))
+- **Docker Compose** hanya untuk Postgres di pengembangan lokal
 
 ## Menjalankan di lokal
 

@@ -95,6 +95,10 @@ _Avoid_: memakai "topik" untuk kelompok
 Pasangan kurasi antara kata sehari-hari dan istilah hukum (mis. "dipecat" → "pemutusan hubungan kerja"), dipakai untuk menerjemahkan Pertanyaan Pengguna menjadi kata kunci pencarian.
 _Avoid_: sinonim, kamus
 
+**Penerjemah**:
+Bagian TahuHak yang mengubah Pertanyaan Pengguna menjadi kata kunci hukum dan memilih paling banyak satu Topik yang cocok. Bila tidak ada Topik yang cocok, kata kuncinya tetap dipakai untuk mencari Pasal. Penerjemah tidak menulis isi Jawaban.
+_Avoid_: AI, chatbot, penerjemah bahasa
+
 **Jawaban**:
 Rakitan Pasal yang relevan beserta teks, Uraian Awam, Status, Catatan Putusan MK, dan langkah selanjutnya dari Topik, ditambah disclaimer. Seluruh isinya sudah diperiksa sebelumnya; tidak ada kalimat hukum yang dikarang saat itu.
 _Avoid_: jawaban AI
